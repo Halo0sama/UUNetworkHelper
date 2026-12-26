@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+build/
+dist/
+Vendor/
+*.app/
+*.dmg
+*.zip
+*.log
+*.profile
+*.plist
+*.json
+*.p12
+*.pem
+*.key
+.env*
